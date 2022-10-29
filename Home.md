@@ -9,6 +9,7 @@ This is a source code generator that generates API and SPA (for now).
 - 🛢️ Supports MySQL, PostgreSQL, SQLite, MSSQL & Oracle DB.
 - ☁️ File upload support to S3, Google Cloud Storage and azure out of the box.
 - ✉️ Mailgun, Sparkpost and SMTP support out of the box.
+- 🚀 Customizable starter for full customizable build experiences.
 - 💵 Affordable (Free)
 - 🔒 Secure, Generated code is safe from any known vulnerability.
 - 🥰 Lovable development experience since we generate linters, pre commit hooks, VS Code extension recommendation, unit test, Nginx configs, and a framework with great typing support.
